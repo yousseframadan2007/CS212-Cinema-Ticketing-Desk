@@ -1,0 +1,4 @@
+Action: Undo latest refund transaction
+Inputs: 17
+Expected: Top booking popped from stack and re-inserted into BST ("Refund undone. Booking 1001 restored.")
+Actual: Pass

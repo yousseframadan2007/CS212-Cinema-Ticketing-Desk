@@ -1,0 +1,4 @@
+Action: Refund booking 1001
+Inputs: 14 (Code: 1001), 15
+Expected: Booking removed from BST, pushed to top of LIFO refund stack
+Actual: Pass

@@ -1,0 +1,4 @@
+Action: Queue requests for youssef and hamza
+Inputs: 7 (youssef, 10, 1), 7 (hamza, 3, 1), 8
+Expected: 2 pending requests displayed in FIFO order
+Actual: Pass

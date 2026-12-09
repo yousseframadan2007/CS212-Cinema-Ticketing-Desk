@@ -1,0 +1,4 @@
+Action: Display active bookings in sorted order
+Inputs: 12
+Expected: BST Inorder traversal prints Code 1001 then Code 1002
+Actual: Pass

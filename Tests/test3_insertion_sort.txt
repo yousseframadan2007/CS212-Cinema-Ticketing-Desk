@@ -1,0 +1,4 @@
+Action: Sort screenings by numeric ID
+Inputs: 6
+Expected: Screenings listed ascendingly (ID: 1, 2, 3, 10)
+Actual: Pass

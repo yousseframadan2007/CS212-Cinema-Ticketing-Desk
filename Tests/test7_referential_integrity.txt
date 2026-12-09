@@ -1,0 +1,5 @@
+Action: Attempt to delete Screening 1 with active bookings
+Inputs: 4 (ID: 1)
+Expected: Deletion blocked to preserve data integrity
+Actual Output: "Rejected: this screening has bookings or pending requests."
+Result: Pass
